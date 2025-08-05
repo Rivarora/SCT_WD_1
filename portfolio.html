@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Portfolio | ProSolutions</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"><i class="fas fa-chess-queen"></i></span>
+                <span class="logo-text">ProSolutions</span>
+            </a>
+            
+            <div class="menu-toggle" id="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html" class="active">Portfolio</a></li>
+                <li><a href="contact.html" class="cta-button">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Portfolio Hero -->
+    <header class="page-hero portfolio-hero">
+        <div class="container">
+            <h1>Our Portfolio</h1>
+            <p>Explore our successful projects and client success stories</p>
+        </div>
+    </header>
+
+    <!-- Portfolio Content -->
+    <main class="container">
+        <section class="portfolio-intro">
+            <h2 class="section-title">Selected Works</h2>
+            <p class="section-subtitle">Browse through our featured projects across various industries and service categories.</p>
+            
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web Development</button>
+                <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+                <button class="filter-btn" data-filter="marketing">Digital Marketing</button>
+                <button class="filter-btn" data-filter="design">UI/UX Design</button>
+            </div>
+        </section>
+
+        <section class="portfolio-grid">
+            <div class="portfolio-item" data-category="web">
+                <div class="portfolio-image">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71" alt="E-commerce Website">
+                    <div class="overlay">
+                        <a href="#" class="view-btn"><i class="fas fa-search-plus"></i></a>
+                    </div>
+                </div>
+                <div class="portfolio-info">
+                    <h3>Global E-Commerce Platform</h3>
+                    <p class="category">Web Development</p>
+                    <p>Built a scalable e-commerce solution for an international retail brand.</p>
+                    <a href="#" class="btn btn-outline">View Case Study</a>
+                </div>
+            </div>
+            
+            <div class="portfolio-item" data-category="mobile">
+                <div class="portfolio-image">
+                    <img src="https://images.unsplash.com/photo-1555774698-0b77e0d5fac6" alt="Fitness Mobile App">
+                    <div class="overlay">
+                        <a href="#" class="view-btn"><i class="fas fa-search-plus"></i></a>
+                    </div>
+                </div>
+                <div class="portfolio-info">
+                    <h3>Fitness Tracker App</h3>
+                    <p class="category">Mobile App Development</p>
+                    <p>Cross-platform fitness application with AI-powered recommendations.</p>
+                    <a href="#" class="btn btn-outline">View Case Study</a>
+                </div>
+            </div>
+            
+            <div class="portfolio-item" data-category="marketing">
+                <div class="portfolio-image">
+                    <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d" alt="Digital Marketing">
+                    <div class="overlay">
+                        <a href="#" class="view-btn"><i class="fas fa-search-plus"></i></a>
+                    </div>
+                </div>
+                <div class="portfolio-info">
+                    <h3>SEO Campaign</h3>
+                    <p class="category">Digital Marketing</p>
+                    <p>Increased organic traffic by 300% for a B2B software company.</p>
+                    <a href="#" class="btn btn-outline">View Case Study</a>
+                </div>
+            </div>
+            
+            <div class="portfolio-item" data-category="design">
+                <div class="portfolio-image">
+                    <img src="https://images.unsplash.com/photo-1541462608143-67571c6738dd" alt="UI/UX Design">
+                    <div class="overlay">
+                        <a href="#" class="view-btn"><i class="fas fa-search-plus"></i></a>
+                    </div>
+                </div>
+                <div class="portfolio-info">
+                    <h3>Banking App Redesign</h3>
+                    <p class="category">UI/UX Design</p>
+                    <p>Complete redesign of mobile banking experience for a financial institution.</p>
+                    <a href="#" class="btn btn-outline">View Case Study</a>
+                </div>
+            </div>
+            
+            <div class="portfolio-item" data-category="web">
+                <div class="portfolio-image">
+                    <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d" alt="CMS Website">
+                    <div class="overlay">
+                        <a href="#" class="view-btn"><i class="fas fa-search-plus"></i></a>
+                    </div>
+                </div>
+                <div class="portfolio-info">
+                    <h3>University CMS Portal</h3>
+                    <p class="category">Web Development</p>
+                    <p>Custom content management system for a major university.</p>
+                    <a href="#" class="btn btn-outline">View Case Study</a>
+                </div>
+            </div>
+            
+            <div class="portfolio-item" data-category="mobile">
+                <div class="portfolio-image">
+                    <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c" alt="Food Delivery App">
+                    <div class="overlay">
+                        <a href="#" class="view-btn"><i class="fas fa-search-plus"></i></a>
+                    </div>
+                </div>
+                <div class="portfolio-info">
+                    <h3>Food Delivery App</h3>
+                    <p class="category">Mobile App Development</p>
+                    <p>On-demand food delivery platform with real-time tracking.</p>
+                    <a href="#" class="btn btn-outline">View Case Study</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="clients-section">
+            <h2 class="section-title">Trusted By Industry Leaders</h2>
+            <div class="clients-grid">
+                <div class="client-logo">
+                    <img src="https://via.placeholder.com/150x80?text=Client+1" alt="Client 1">
+                </div>
+                <div class="client-logo">
+                    <img src="https://via.placeholder.com/150x80?text=Client+2" alt="Client 2">
+                </div>
+                <div class="client-logo">
+                    <img src="https://via.placeholder.com/150x80?text=Client+3" alt="Client 3">
+                </div>
+                <div class="client-logo">
+                    <img src="https://via.placeholder.com/150x80?text=Client+4" alt="Client 4">
+                </div>
+                <div class="client-logo">
+                    <img src="https://via.placeholder.com/150x80?text=Client+5" alt="Client 5">
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <h2>Ready to Start Your Project?</h2>
+            <p>Contact us today to discuss how we can help bring your vision to life.</p>
+            <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
